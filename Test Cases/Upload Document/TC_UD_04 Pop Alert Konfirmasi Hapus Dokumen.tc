@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Verifikasi penghapusan dokumen melalui pop alert konfirmasi (gunakan pada dokumen uji/dummy)</description>
+   <name>TC_UD_04 Pop Alert Konfirmasi Hapus Dokumen</name>
+   <tag>pop-alert,upload-document,destructive</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b1b2c3d4-0002-4000-8000-000000000005</testCaseGuid>
+</TestCaseEntity>

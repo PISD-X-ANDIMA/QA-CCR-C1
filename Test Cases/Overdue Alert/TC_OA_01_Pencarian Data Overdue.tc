@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Verifikasi pencarian data tagihan pada halaman Overdue Alert</description>
+   <name>TC_OA_01_Pencarian Data Overdue</name>
+   <tag>overdue-alert,search</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b1b2c3d4-0004-4000-8000-000000000004</testCaseGuid>
+</TestCaseEntity>

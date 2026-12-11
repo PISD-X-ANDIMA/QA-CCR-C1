@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Verifikasi alur upload dokumen dengan file PDF valid (Data Files/sample_valid.pdf)</description>
+   <name>TC_UD_01 Upload Dokumen Valid</name>
+   <tag>positive,upload-document</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b1b2c3d4-0002-4000-8000-000000000002</testCaseGuid>
+</TestCaseEntity>

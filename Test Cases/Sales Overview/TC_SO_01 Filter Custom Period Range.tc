@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Verifikasi filter Custom Period pada Sales Overview dapat dibuka dan dipilih rentang bulan (Jul - Sep)</description>
+   <name>TC_SO_01 Filter Custom Period Range</name>
+   <tag>filter,sales-overview</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b1b2c3d4-0001-4000-8000-000000000002</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Verifikasi standarisasi pagination (ubah rows per page ke 20, navigasi halaman berikutnya dan kembali) pada Overdue Alert</description>
+   <name>TC_OA_02_Standarisasi Pagination Overdue Alert</name>
+   <tag>overdue-alert,pagination</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b1b2c3d4-0004-4000-8000-000000000002</testCaseGuid>
+</TestCaseEntity>

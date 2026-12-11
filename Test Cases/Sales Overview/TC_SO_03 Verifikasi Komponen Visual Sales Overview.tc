@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Verifikasi komponen visual chart dan kartu ringkasan pada halaman Sales Overview ter-render dengan benar</description>
+   <name>TC_SO_03 Verifikasi Komponen Visual Sales Overview</name>
+   <tag>ui,sales-overview</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b1b2c3d4-0001-4000-8000-000000000004</testCaseGuid>
+</TestCaseEntity>

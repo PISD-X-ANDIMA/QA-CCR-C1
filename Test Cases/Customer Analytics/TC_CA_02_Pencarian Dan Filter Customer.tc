@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Verifikasi fitur pencarian customer pada halaman Customer Analytics</description>
+   <name>TC_CA_02_Pencarian Dan Filter Customer</name>
+   <tag>search,customer-analytics</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b1b2c3d4-0003-4000-8000-000000000003</testCaseGuid>
+</TestCaseEntity>

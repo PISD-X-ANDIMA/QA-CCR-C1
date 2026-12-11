@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Verifikasi pop alert konfirmasi hapus muncul saat klik Delete dan pembatalan (Cancel) menjaga dokumen tetap ada</description>
+   <name>TC_UD_03 Pop Alert Konfirmasi Hapus Batal</name>
+   <tag>pop-alert,upload-document</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b1b2c3d4-0002-4000-8000-000000000004</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Verifikasi standarisasi pagination (ubah rows per page ke 20 dan navigasi halaman) pada Customer Analytics</description>
+   <name>TC_CA_03_Standarisasi Pagination Customer Analytics</name>
+   <tag>pagination,customer-analytics</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b1b2c3d4-0003-4000-8000-000000000004</testCaseGuid>
+</TestCaseEntity>

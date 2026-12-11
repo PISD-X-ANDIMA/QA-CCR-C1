@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Verifikasi kartu metrik ringkasan dan tabel daftar customer tampil pada halaman Customer Analytics</description>
+   <name>TC_CA_01_Verifikasi Daftar Dan Metrik Customer</name>
+   <tag>ui,customer-analytics</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b1b2c3d4-0003-4000-8000-000000000002</testCaseGuid>
+</TestCaseEntity>
